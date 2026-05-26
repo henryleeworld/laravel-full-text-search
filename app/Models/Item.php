@@ -2,19 +2,14 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
 use Laravel\Scout\Searchable;
 
+#[Fillable(['title'])]
 class Item extends Model
 {
     use Searchable;
-
-    /**
-     * The attributes that are mass assignable.
-     *
-     * @var list<string>
-     */
-    public $fillable = ['title'];
 
     /**
      * Get the index name for the model.
